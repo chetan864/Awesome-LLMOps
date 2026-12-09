@@ -837,3 +837,5 @@ An awesome & curated list of the best LLMOps tools for developers.
 | [pleisto/flappy](https://github.com/pleisto/flappy)                                                     | Production-Ready LLM Agent SDK for Every Developer                                                                                | ![GitHub Badge](https://img.shields.io/github/stars/pleisto/flappy.svg?style=flat-square)                                |
 
 **[⬆ back to ToC](#table-of-contents)**
+
+| [TokenHawk](https://github.com/chetan864/chetan864.github.io) | Local cost tracking for OpenAI, Anthropic and Gemini Python SDKs: per-model, per-feature and per-customer costs, budgets that warn or block. No proxy, MIT. | [![GitHub Badge](https://img.shields.io/github/stars/chetan864/chetan864.github.io.svg?style=flat-square)](https://github.com/chetan864/chetan864.github.io) |
